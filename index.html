@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIRDOSH | TRANSMISSION PENDING</title>
+    <style>
+        :root {
+            --bg-color: #0a0a0a;
+            --accent-color: #ff3e3e;
+            --text-color: #ffffff;
+            --secondary-text: #888888;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 1rem;
+            font-weight: 300;
+            color: var(--secondary-text);
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+        }
+
+        .main-alert {
+            font-size: 3rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            margin: 0;
+            line-height: 1.1;
+            animation: pulse 2s infinite;
+        }
+
+        .sub-text {
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: var(--accent-color);
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .email-capture {
+            margin-top: 3rem;
+        }
+
+        input[type="email"] {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid var(--secondary-text);
+            color: var(--text-color);
+            padding: 10px;
+            width: 250px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input[type="email"]:focus {
+            border-bottom-color: var(--accent-color);
+        }
+
+        button {
+            background: transparent;
+            border: 1px solid var(--text-color);
+            color: var(--text-color);
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-left: 10px;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            background: var(--text-color);
+            color: var(--bg-color);
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.6; }
+            100% { opacity: 1; }
+        }
+
+        /* Scanline effect */
+        body::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0; left: 0; bottom: 0; right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            z-index: 2;
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>NIRDOSH</h1>
+        <p class="main-alert">ILLEGAL MERCH<br>COMING SOON</p>
+        <p class="sub-text">// SYSTEM_ENCRYPTED_ACCESS_ONLY //</p>
+
+        <div class="email-capture">
+            <input type="email" placeholder="ENTER EMAIL FOR THE DROP" required>
+            <button onclick="alert('You have been added to the watchlist, Master Tony.')">JOIN</button>
+        </div>
+    </div>
+
+</body>
+</html>
